@@ -1,0 +1,150 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    color: #222;
+}
+
+header {
+    background: #12345a;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        #102b4c,
+        #245b91
+    );
+
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+    min-height: 420px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.tag {
+    color: #e8bd65;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 25px 0;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.9;
+}
+
+
+.hero h1 {
+    font-size: 42px;
+}
+
+.btn {
+    display: inline-block;
+    background: white;
+    color: #174477;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+#services {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.service {
+    background: white;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+#contact {
+    text-align: center;
+    padding: 50px;
+    background: #e4ebf3;
+}
+
+button {
+    background: #174477;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.service {
+    background: white;
+    padding: 30px;
+    width: 280px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.service:hover {
+    transform: translateY(-8px);
+}
+
+.service h3 {
+    color: #174477;
+}
+
+.service p {
+    line-height: 1.8;
+}
